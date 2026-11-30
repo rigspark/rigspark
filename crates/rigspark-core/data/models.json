@@ -1,7 +1,43 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-11-10T20:12:13.695Z",
+  "generatedAt": "2026-11-30T13:42:21.355Z",
   "models": [
+    {
+      "id": "inkling-2-mini:26b-a5b",
+      "family": "inkling2_loop",
+      "params": "26.1B",
+      "architecture": "moe",
+      "activeParams": "3.1B",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 1048576.0,
+      "capabilities": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "addedAt": "2026-11-30",
+      "provenance": "auto",
+      "source": {
+        "ollama": "inkling-2-mini:26b-a5b"
+      },
+      "quantizations": [
+        {
+          "name": "IQ4_NL",
+          "diskBytes": 18269746752.0,
+          "minRamBytes": 21010208765.0,
+          "minVramBytes": 21010208765.0,
+          "sha256": "cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4",
+          "projectors": [
+            {
+              "bytes": 641805984,
+              "sha256": "e914997fe07fb2066bfdce855ec7275c15bc2b624e5423149f1027839593d9cb"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "bonsai-2:27b",
       "family": "qwen35",
