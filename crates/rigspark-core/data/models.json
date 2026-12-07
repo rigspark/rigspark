@@ -1,7 +1,43 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-11-30T13:42:21.355Z",
+  "generatedAt": "2026-12-07T13:25:42.013Z",
   "models": [
+    {
+      "id": "qwen4:35b-a3b",
+      "family": "qwen4exp",
+      "params": "56.4B",
+      "architecture": "moe",
+      "activeParams": "24.4B",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 1048576.0,
+      "capabilities": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "addedAt": "2026-12-07",
+      "provenance": "auto",
+      "source": {
+        "ollama": "qwen4:35b-a3b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_M",
+          "diskBytes": 36981013760.0,
+          "minRamBytes": 42528165824.0,
+          "minVramBytes": 42528165824.0,
+          "sha256": "daea797ee6a0390bb39e5326cc8655400d2adaff038a9ef663991723546af1f5",
+          "projectors": [
+            {
+              "bytes": 902822112,
+              "sha256": "fa3362663e3f003bf4b5af85b263beab3f9ca2deb1375b4237445cba3e159b2e"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "inkling-2-mini:26b-a5b",
       "family": "inkling2_loop",
