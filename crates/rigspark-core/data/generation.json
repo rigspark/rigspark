@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T13:27:50.513Z",
+  "generatedAt": "2026-12-14T19:17:37.158Z",
   "models": [
     {
       "id": "flux1-schnell:fp16",
@@ -1981,6 +1981,47 @@
       ]
     },
     {
+      "id": "pan2:fastpan2_int8_convrot",
+      "family": "pan2",
+      "kind": "video",
+      "params": "25.7B",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "addedAt": "2026-12-14",
+      "provenance": "auto",
+      "default": false,
+      "source": "https://huggingface.co/Comfy-Org/PAN2",
+      "files": [
+        {
+          "role": "diffusion",
+          "folder": "diffusion_models",
+          "repo": "Comfy-Org/PAN2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
+          "file": "diffusion_models/fastpan2_int8_convrot.safetensors",
+          "sha256": "885b5f00a06b9489a0a6a9de75b0809772e1103a311bbccb6452b27dc64437f2",
+          "bytes": 27466522060
+        },
+        {
+          "role": "text-encoder",
+          "folder": "text_encoders",
+          "repo": "Comfy-Org/PAN2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
+          "file": "text_encoders/qwen3.5_9b_int8_convrot.safetensors",
+          "sha256": "32e3787472f708fa5f83624acbf5ef23f7fc89c439e05065ea57cfe5a97f025a",
+          "bytes": 9748121532
+        },
+        {
+          "role": "vae",
+          "folder": "vae",
+          "repo": "Comfy-Org/PAN2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
+          "file": "vae/wan2.2_vae.safetensors",
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+          "bytes": 1409400960
+        }
+      ]
+    },
+    {
       "id": "pan2:pan2_bf16",
       "family": "pan2",
       "kind": "video",
@@ -1996,7 +2037,7 @@
           "role": "diffusion",
           "folder": "diffusion_models",
           "repo": "Comfy-Org/PAN2",
-          "revision": "a97db318eab044a42abba9841b16b308078c6db2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
           "file": "diffusion_models/pan2_bf16.safetensors",
           "sha256": "07f59594371c7716db9a7cf348c914f5442e64ac97323a31987e5723289fa951",
           "bytes": 67369650976
@@ -2005,7 +2046,7 @@
           "role": "text-encoder",
           "folder": "text_encoders",
           "repo": "Comfy-Org/PAN2",
-          "revision": "a97db318eab044a42abba9841b16b308078c6db2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
           "file": "text_encoders/qwen3.5_9b_int8_convrot.safetensors",
           "sha256": "32e3787472f708fa5f83624acbf5ef23f7fc89c439e05065ea57cfe5a97f025a",
           "bytes": 9748121532
@@ -2014,7 +2055,7 @@
           "role": "vae",
           "folder": "vae",
           "repo": "Comfy-Org/PAN2",
-          "revision": "a97db318eab044a42abba9841b16b308078c6db2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
           "file": "vae/wan2.2_vae.safetensors",
           "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
           "bytes": 1409400960
@@ -2037,7 +2078,7 @@
           "role": "diffusion",
           "folder": "diffusion_models",
           "repo": "Comfy-Org/PAN2",
-          "revision": "a97db318eab044a42abba9841b16b308078c6db2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
           "file": "diffusion_models/pan2_int8_convrot.safetensors",
           "sha256": "a906882e609f91be1cbe8ca26365d6c3d10535c998b0a99b92e462f92be57327",
           "bytes": 26680974884
@@ -2046,7 +2087,7 @@
           "role": "text-encoder",
           "folder": "text_encoders",
           "repo": "Comfy-Org/PAN2",
-          "revision": "a97db318eab044a42abba9841b16b308078c6db2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
           "file": "text_encoders/qwen3.5_9b_int8_convrot.safetensors",
           "sha256": "32e3787472f708fa5f83624acbf5ef23f7fc89c439e05065ea57cfe5a97f025a",
           "bytes": 9748121532
@@ -2055,7 +2096,7 @@
           "role": "vae",
           "folder": "vae",
           "repo": "Comfy-Org/PAN2",
-          "revision": "a97db318eab044a42abba9841b16b308078c6db2",
+          "revision": "318dce05ad26deaf6c5f44cb1c4cd63c93f30597",
           "file": "vae/wan2.2_vae.safetensors",
           "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
           "bytes": 1409400960
