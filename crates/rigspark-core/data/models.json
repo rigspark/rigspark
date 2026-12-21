@@ -1,7 +1,208 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-07T13:25:42.013Z",
+  "generatedAt": "2026-12-21T10:35:51.417Z",
   "models": [
+    {
+      "id": "clef-2:35b-a3b",
+      "family": "clef2",
+      "params": "55.6B",
+      "architecture": "moe",
+      "activeParams": "24.4B",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 1048576.0,
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "addedAt": "2026-12-21",
+      "provenance": "auto",
+      "source": {
+        "ollama": "clef-2:35b-a3b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_M",
+          "diskBytes": 33917051680.0,
+          "minRamBytes": 39004609432.0,
+          "minVramBytes": 39004609432.0,
+          "sha256": "f48b9c50adc576d58cdee909de576545a996a11b10d944983265c5c3b4476d00",
+          "projectors": [
+            {
+              "bytes": 902822240,
+              "sha256": "14c94f043a38cd7209866814204c6e0ab8644df1dbf1aab398c0cffbc5b2d111"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "molmoweb2:27b",
+      "family": "qwen35",
+      "params": "26.9B",
+      "architecture": "dense",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 262144.0,
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "addedAt": "2026-12-21",
+      "provenance": "auto",
+      "source": {
+        "ollama": "molmoweb2:27b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_M",
+          "diskBytes": 17673184320.0,
+          "minRamBytes": 20324161968.0,
+          "minVramBytes": 20324161968.0,
+          "sha256": "00364fc5ad7b81c40a2695889d28930d336949c218226b23b83edd98e702b06d",
+          "projectors": [
+            {
+              "bytes": 931146976,
+              "sha256": "a1ac193c6404f5e1738a0a54830da7dd577b70241880fc2c9fbf99918f6a8ffd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "molmoweb2:2b",
+      "family": "qwen35",
+      "params": "1.9B",
+      "architecture": "dense",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 262144.0,
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "addedAt": "2026-12-21",
+      "provenance": "auto",
+      "source": {
+        "ollama": "molmoweb2:2b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_M",
+          "diskBytes": 1956583136.0,
+          "minRamBytes": 2250070607.0,
+          "minVramBytes": 2250070607.0,
+          "sha256": "48681d52ae4c49f7c673438bdeb5b6d4a26f6710ab1d7481a1256585704f3c1d",
+          "projectors": [
+            {
+              "bytes": 671373504,
+              "sha256": "03bd70343dd0e1d5f57976d17b86b0f5c28b17d872bd4425f88928308b2feb1f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "molmoweb2:4b",
+      "family": "qwen35",
+      "params": "4.2B",
+      "architecture": "dense",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 262144.0,
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "addedAt": "2026-12-21",
+      "provenance": "auto",
+      "source": {
+        "ollama": "molmoweb2:4b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_M",
+          "diskBytes": 3416813504.0,
+          "minRamBytes": 3929335530.0,
+          "minVramBytes": 3929335530.0,
+          "sha256": "ca5736a70bfc46a9107860e9d6a21d1617d3fd5771f095fa76abc0f8beca2dcb",
+          "projectors": [
+            {
+              "bytes": 675569856,
+              "sha256": "82e0433df524addc8ccccfd4775c242120393d616837131f1fbdeb4f8a46d28d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "molmoweb2:9b",
+      "family": "qwen35",
+      "params": "9.0B",
+      "architecture": "dense",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 262144.0,
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "addedAt": "2026-12-21",
+      "provenance": "auto",
+      "source": {
+        "ollama": "molmoweb2:9b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_M",
+          "diskBytes": 6602718112.0,
+          "minRamBytes": 7593125829.0,
+          "minVramBytes": 7593125829.0,
+          "sha256": "b9b918fe086311cd142db880925d1bd07c0637c1d87d42d40862a1bbbfda5406",
+          "projectors": [
+            {
+              "bytes": 921705568,
+              "sha256": "5ae9b03e77e26a242e4179df990b5941c3507c39d8651b8b69326c86f502ab87"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muse-glimmer-1.5:30b",
+      "family": "muse-glimmer",
+      "params": "27.9B",
+      "architecture": "dense",
+      "license": "apache-2.0",
+      "openWeight": true,
+      "contextLength": 1048576.0,
+      "capabilities": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "addedAt": "2026-12-21",
+      "provenance": "auto",
+      "source": {
+        "ollama": "muse-glimmer-1.5:30b"
+      },
+      "quantizations": [
+        {
+          "name": "Q4_K_S",
+          "diskBytes": 17350567200.0,
+          "minRamBytes": 20763875324.0,
+          "minVramBytes": 20763875324.0,
+          "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+          "projectors": [
+            {
+              "bytes": 1664293760,
+              "sha256": "7b7ccaf0d05732d42c6c41add16616086cffdf426c7c55b9460db82429da2827"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "qwen4:35b-a3b",
       "family": "qwen4exp",
